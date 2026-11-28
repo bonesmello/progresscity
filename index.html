@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08121d">
+  <meta name="description" content="Progress City is a personal, private-by-design Raspberry Pi project bringing family storage, self-hosted tools, and a planned encrypted cloud backup system together.">
+  <meta property="og:title" content="Progress City | Small server. Big possibilities.">
+  <meta property="og:description" content="A modern home lab with an optimistic vision: keep useful technology close to home.">
+  <meta property="og:type" content="website">
+  <title>Progress City — The future runs closer to home</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-background" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="nav-shell wrap">
+      <a class="brand" href="./" aria-label="Progress City, homepage">
+        <img class="brand-mark" src="favicon.svg" alt="" width="38" height="38">
+        <span class="brand-text"><strong>PROGRESS<span>CITY</span></strong><small>PERSONAL SYSTEMS LAB</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#mission">Mission</a>
+        <a href="#systems">Systems</a>
+        <a href="#blueprint">Blueprint</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://github.com/bonesmello/progresscity" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="light-dot"></span> SMALL SYSTEMS. BIG POSSIBILITIES. <span class="eyebrow-rule"></span> EST. 2026</div>
+        <h1 id="hero-title">The future runs <span class="headline-accent">closer to home.</span></h1>
+        <p class="hero-lede">Meet <strong>Progress City</strong> — a personal Raspberry Pi project where practical technology, thoughtful design, and a little retro-futuristic optimism come together.</p>
+        <p class="hero-support">Private file storage. Self-hosted tools. Secure remote connections. And an encrypted off-site backup system in the works.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#systems">Explore the project <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#mission">The philosophy <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-footnote"><span class="spark" aria-hidden="true">✦</span> Designed for real life. Hosted at home. Public information site only.</div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Retro-futuristic glowing city skyline with an orbital beacon and network lines">
+        <div class="art-topline"><span>PC / SYSTEMS DIVISION</span><span class="pulse-inline"><i></i> PROJECT ACTIVE</span></div>
+        <svg class="city-scape" viewBox="0 0 720 690" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="city-title city-desc">
+          <title id="city-title">The Progress City skyline</title>
+          <desc id="city-desc">An illustration of an imaginary art-deco city of tomorrow, radiating light from a central tower above a technical grid.</desc>
+          <defs>
+            <linearGradient id="citySky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2435"/><stop offset=".48" stop-color="#0a1727"/><stop offset="1" stop-color="#09121e"/></linearGradient>
+            <linearGradient id="towerFace" x1="0" y1="0" x2="1" y2=".12"><stop stop-color="#18364a"/><stop offset=".48" stop-color="#27546a"/><stop offset="1" stop-color="#0e2738"/></linearGradient>
+            <linearGradient id="goldEdge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffe0a1"/><stop offset="1" stop-color="#ab8760"/></linearGradient>
+            <radialGradient id="cityGlow"><stop stop-color="#3ba5ba" stop-opacity=".35"/><stop offset=".55" stop-color="#1f607e" stop-opacity=".12"/><stop offset="1" stop-color="#0a1524" stop-opacity="0"/></radialGradient>
+            <linearGradient id="ground" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#87d5d6" stop-opacity=".22"/><stop offset="1" stop-color="#87d5d6" stop-opacity="0"/></linearGradient>
+            <filter id="softGlow"><feGaussianBlur stdDeviation="7"/></filter>
+            <pattern id="windowRows" width="16" height="21" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="3" height="6" rx="1" fill="#7cdbdf" opacity=".7"/><rect x="12" y="5" width="2" height="6" rx="1" fill="#e7be79" opacity=".7"/></pattern>
+          </defs>
+          <rect width="720" height="690" fill="url(#citySky)"/>
+          <circle cx="360" cy="305" r="315" fill="url(#cityGlow)"/>
+          <g stroke="#69cbcf" stroke-opacity=".18" fill="none"><circle cx="361" cy="264" r="198"/><circle cx="361" cy="264" r="243" stroke-dasharray="4 10"/><circle cx="361" cy="264" r="145" stroke-opacity=".12"/><path d="M0 200H720M0 310H720M0 420H720M155 0V690M565 0V690" stroke-opacity=".08"/></g>
+          <g class="orbital" fill="none"><ellipse cx="361" cy="267" rx="256" ry="90" transform="rotate(-24 361 267)" stroke="#d8b879" stroke-width="2.4" stroke-opacity=".45" stroke-dasharray="6 10"/><circle cx="584" cy="169" r="6" fill="#f5d58d" stroke="none"/></g>
+          <g fill="#bddce0" opacity=".72"><circle cx="94" cy="109" r="2"/><circle cx="603" cy="101" r="2.5"/><circle cx="643" cy="349" r="2"/><circle cx="165" cy="321" r="2"/><circle cx="489" cy="58" r="2"/><circle cx="48" cy="313" r="1.5"/><circle cx="546" cy="255" r="1.5"/></g>
+          <g opacity=".75" stroke="#8ac8c6" stroke-width="1"><path d="M9 448H711" opacity=".35"/><path d="M0 516H720" opacity=".2"/></g>
+          <g class="skyline-back" fill="#132c3e" stroke="#438193" stroke-width="1.2" stroke-opacity=".45">
+            <path d="M9 508V389H69V508Z"/><path d="M80 508V320H112V285H151V320H172V508Z"/><path d="M183 508V384H231V508Z"/><path d="M514 508V354H565V508Z"/><path d="M575 508V319H605V292H645V319H665V508Z"/><path d="M674 508V408H714V508Z"/>
+          </g>
+          <path d="M0 504H720V545H0Z" fill="#0d2736"/>
+          <g class="city-windows" fill="url(#windowRows)" opacity=".64"><rect x="13" y="393" width="53" height="112"/><rect x="88" y="329" width="77" height="176"/><rect x="188" y="390" width="36" height="115"/><rect x="519" y="359" width="42" height="146"/><rect x="581" y="329" width="77" height="176"/><rect x="680" y="414" width="27" height="91"/></g>
+          <g class="center-tower">
+            <path d="M253 506V322L279 300V247L302 231V181L321 168V114L360 63L399 114V168L418 181V231L441 247V300L467 322V506Z" fill="url(#towerFace)" stroke="#5fa8b2" stroke-width="2.2"/>
+            <path d="M303 506V245L322 227V161L360 108L398 161V227L417 245V506" fill="none" stroke="#f4d095" stroke-width="3" opacity=".83"/>
+            <path d="M340 506V122L360 95L380 122V506" fill="#15384c" stroke="#73bdbf" stroke-width="1.2"/>
+            <path d="M355 63V25M365 63V25" stroke="#f8d38d" stroke-width="2"/><circle cx="360" cy="23" r="9" fill="#f3cf87"/><circle class="beacon-glow" cx="360" cy="23" r="18" fill="#f3cf87" opacity=".25" filter="url(#softGlow)"/>
+            <g fill="#f0c881" opacity=".87"><path d="M330 179H390V183H330Z"/><path d="M320 237H400V241H320Z"/><path d="M307 307H413V311H307Z"/><path d="M281 367H439V371H281Z"/></g>
+            <g fill="#80d0d3" opacity=".85"><rect x="348" y="148" width="7" height="17" rx="2"/><rect x="365" y="148" width="7" height="17" rx="2"/><rect x="348" y="193" width="7" height="20" rx="2"/><rect x="365" y="193" width="7" height="20" rx="2"/><rect x="348" y="254" width="7" height="26" rx="2"/><rect x="365" y="254" width="7" height="26" rx="2"/><rect x="348" y="325" width="7" height="31" rx="2"/><rect x="365" y="325" width="7" height="31" rx="2"/></g>
+            <path d="M241 322H479M241 357H479M241 394H479" stroke="#59acb9" stroke-opacity=".38"/>
+            <path d="M310 506V390H410V506" fill="#0d283a" stroke="#c1b58a" stroke-opacity=".8"/><path d="M331 506V412Q360 386 389 412V506" fill="#0a2131" stroke="#7eced2" stroke-width="2"/>
+          </g>
+          <g class="side-towers" fill="url(#towerFace)" stroke="#68aeb7" stroke-width="1.6">
+            <path d="M165 506V379H197V327L221 310L245 327V379H268V506Z"/><path d="M453 506V378H475V327L499 309L523 327V378H553V506Z"/>
+            <path d="M195 375H247M475 375H526" stroke="#d3b985" stroke-width="3"/>
+            <path d="M221 310V271M499 309V271" stroke="#dfcc9d" stroke-width="3"/>
+          </g>
+          <g class="city-windows" fill="#b7e0d7" opacity=".8"><rect x="193" y="398" width="8" height="14"/><rect x="214" y="398" width="8" height="14"/><rect x="235" y="398" width="8" height="14"/><rect x="193" y="432" width="8" height="14"/><rect x="214" y="432" width="8" height="14"/><rect x="235" y="432" width="8" height="14"/><rect x="476" y="398" width="8" height="14"/><rect x="497" y="398" width="8" height="14"/><rect x="518" y="398" width="8" height="14"/><rect x="476" y="432" width="8" height="14"/><rect x="497" y="432" width="8" height="14"/><rect x="518" y="432" width="8" height="14"/></g>
+          <g class="ground-grid" fill="none" stroke="url(#ground)" stroke-width="1.25"><path d="M0 548H720M0 580H720M0 622H720M0 678H720"/><path d="M360 535L0 690M360 535L105 690M360 535L219 690M360 535L312 690M360 535L408 690M360 535L501 690M360 535L615 690M360 535L720 690"/></g>
+          <path d="M0 522H720" stroke="#f1c87f" opacity=".6"/><path d="M0 527H720" stroke="#70d2d6" opacity=".55" filter="url(#softGlow)"/>
+          <g font-family="Arial, sans-serif" font-size="11" fill="#78b5bd" letter-spacing="2"><text x="26" y="651">FUTURE / FORWARD</text><text x="694" y="651" text-anchor="end">NODE 001</text></g>
+        </svg>
+        <div class="art-caption"><span>FIG. 01</span><span>AN OPTIMISTIC LITTLE CITY OF SYSTEMS</span><span>▲</span></div>
+      </div>
+    </section>
+
+    <div class="signal-strip" aria-label="Project focus areas">
+      <div class="wrap signal-strip-inner"><span><b>01</b> LOCAL FIRST</span><i></i><span><b>02</b> PRIVATE BY DESIGN</span><i></i><span><b>03</b> PRACTICAL BY NATURE</span><i></i><span><b>04</b> ALWAYS EVOLVING</span></div>
+    </div>
+
+    <section class="section wrap mission-section" id="mission">
+      <div class="section-kicker reveal"><span class="section-index">01 / THE IDEA</span><span class="short-rule"></span> WHY PROGRESS CITY?</div>
+      <div class="mission-grid">
+        <div class="reveal"><h2>Tomorrow-minded.<br><em>Everyday useful.</em></h2></div>
+        <div class="mission-text reveal"><p>Progress City started with a straightforward question: <strong>what if the technology we rely on every day could be more useful, more personal, and a little more fun?</strong></p><p>Built around a Raspberry Pi 5, this home lab combines reliable family storage, a private connection from anywhere, and a locally hosted toolkit for the things its owner loves.</p><p>It's not a startup or a public cloud platform. It's a hands-on personal project — a working experiment in making the tools we use feel truly our own.</p><div class="fine-line"><span class="diamond">◇</span><span>Thoughtful technology. Without the unnecessary complexity.</span></div></div>
+      </div>
+    </section>
+
+    <section class="section systems-section" id="systems">
+      <div class="wrap">
+        <div class="section-kicker reveal"><span class="section-index">02 / CORE SYSTEMS</span><span class="short-rule"></span> UNDER THE HOOD</div>
+        <div class="section-heading-row reveal"><h2>Built to be <em>used.</em></h2><p>Three practical building blocks. One quietly ambitious project.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><div class="feature-header"><span class="feature-number">MODULE / 01</span><span class="state state-live"><i></i> IN USE</span></div><div class="feature-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="5" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h32M15 28h8M15 31h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="33" cy="28" r="2" fill="currentColor"/></svg></div><h3>Private family storage</h3><p>Dedicated spaces for personal files and a shared family collection, managed from one quiet little server at home.</p><div class="card-bottom">LOCAL STORAGE <span>↗</span></div></article>
+          <article class="feature-card reveal"><div class="feature-header"><span class="feature-number">MODULE / 02</span><span class="state state-live"><i></i> IN USE</span></div><div class="feature-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="1.8"/><path d="M9 24h30M24 9c-5.6 5-8.2 10-8.2 15s2.6 10 8.2 15c5.6-5 8.2-10 8.2-15s-2.6-10-8.2-15z" stroke="currentColor" stroke-width="1.8"/><circle cx="35" cy="13" r="4" fill="#f0c67d"/></svg></div><h3>Self-hosted essentials</h3><p>A private D&amp;D reference library and other useful tools, available on the home network or through deliberately restricted remote connections.</p><div class="card-bottom">PERSONAL TOOLS <span>↗</span></div></article>
+          <article class="feature-card planned reveal"><div class="feature-header"><span class="feature-number">MODULE / 03</span><span class="state state-dev"><i></i> IN DEVELOPMENT</span></div><div class="feature-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M10 33a9 9 0 0 1 2-17.7A12.5 12.5 0 0 1 36 18a7.5 7.5 0 0 1 2 15H10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M24 19v15m0 0-5-5m5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Encrypted cloud backup</h3><p>A planned, versioned off-site backup workflow using Google Drive. The connection exists; automated encrypted backups are still being designed and tested.</p><div class="card-bottom">NEXT DEVELOPMENT PHASE <span>↗</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blueprint-section wrap" id="blueprint">
+      <div class="section-kicker reveal"><span class="section-index">03 / THE BLUEPRINT</span><span class="short-rule"></span> HOW IT FITS TOGETHER</div>
+      <div class="section-heading-row reveal"><h2>A simple idea.<br><em>A thoughtful architecture.</em></h2><p>Designed around keeping private services private, and using the public internet only where it makes sense.</p></div>
+      <div class="blueprint-card reveal">
+        <div class="blueprint-top"><span>ARCHITECTURE / HIGH LEVEL</span><span><i class="mini-pulse"></i> LIVING PROJECT</span></div>
+        <div class="blueprint-flow">
+          <div class="flow-node"><div class="flow-glyph glyph-pi">π</div><span class="flow-label">THE FOUNDATION</span><h3>Home server</h3><p>Local storage and self-hosted software on a Raspberry Pi.</p><span class="node-badge">LOCAL</span></div>
+          <div class="flow-connector" aria-hidden="true"><span></span><b>→</b><span></span></div>
+          <div class="flow-node"><div class="flow-glyph">◇</div><span class="flow-label">PRIVATE CONNECTIVITY</span><h3>Secure access</h3><p>Remote access is controlled and limited to approved services.</p><span class="node-badge">RESTRICTED</span></div>
+          <div class="flow-connector" aria-hidden="true"><span></span><b>→</b><span></span></div>
+          <div class="flow-node"><div class="flow-glyph">☁</div><span class="flow-label">THE NEXT STEP</span><h3>Off-site resilience</h3><p>Planned encrypted, recoverable backups in owner-controlled cloud storage.</p><span class="node-badge node-badge-warm">PLANNED</span></div>
+        </div>
+        <div class="blueprint-foot"><span><b>IMPORTANT:</b> This public website does not provide access to the private server, family files, or management interfaces.</span><span class="corner-mark">PC—01</span></div>
+      </div>
+    </section>
+
+    <section class="section transparency-section" id="transparency"><div class="wrap transparency-grid">
+      <div class="reveal"><div class="section-kicker"><span class="section-index">04 / TRANSPARENCY</span><span class="short-rule"></span> THE GOOGLE CONNECTION</div><h2>Open about what<br><em>we're building.</em></h2><p>Progress City Backup is a private, owner-operated integration being developed to use Google Drive for encrypted backups. This is a description of the intended application—not a public Google sign-in service.</p><a class="text-link" href="privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a></div>
+      <div class="transparency-panel reveal"><div class="panel-caption"><span class="dot-gold"></span> PROJECT STATUS / BACKUP WORKFLOW</div><div class="check-line"><span><b>01</b> Google Drive connection</span><span class="badge-done">CONNECTED</span></div><div class="check-line"><span><b>02</b> Encryption + version history</span><span class="badge-pending">PLANNED</span></div><div class="check-line"><span><b>03</b> Scheduled backups + restore tests</span><span class="badge-pending">PLANNED</span></div><div class="panel-warning">No automated encrypted backup is currently represented as operational.</div></div>
+    </div></section>
+
+    <section class="section faq-section wrap" id="questions"><div class="section-kicker reveal"><span class="section-index">05 / COMMON QUESTIONS</span><span class="short-rule"></span> GOOD TO KNOW</div><div class="faq-grid"><div class="reveal"><h2>Curious minds<br><em>welcome.</em></h2><p>The short answers about a small personal project with some big ideas.</p></div><div class="faq-list reveal"><details><summary>Can I create an account on Progress City?<span>+</span></summary><p>No. This website is an informational project page, not a public file-hosting or sign-in service. Access to the actual home server is private and invitation-only.</p></details><details><summary>Does this website connect to my Google Drive?<span>+</span></summary><p>No. The public website does not authenticate users or access Google data. A separate private Rclone-based backup integration is being developed for the owner's account.</p></details><details><summary>Are the encrypted backups running already?<span>+</span></summary><p>Not yet. The Google Drive connection has been established, but encryption, backup scheduling, versioning, and recovery testing are still on the roadmap.</p></details></div></div></section>
+
+    <section class="cta-section wrap reveal" aria-label="Closing statement"><div class="cta-orbit" aria-hidden="true"></div><div><span class="section-index">A SMALL PIECE OF TOMORROW</span><h2>Built at home.<br><em>Made to matter.</em></h2><p>A personal experiment in making everyday technology a little more independent, useful, and enjoyable.</p></div><a class="button button-primary" href="https://github.com/bonesmello/progresscity" target="_blank" rel="noopener noreferrer">Explore the project <span aria-hidden="true">↗</span></a></section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-grid"><a class="brand footer-brand" href="./"><img class="brand-mark" src="favicon.svg" alt="" width="35" height="35"><span class="brand-text"><strong>PROGRESS<span>CITY</span></strong><small>PERSONAL SYSTEMS LAB</small></span></a><p>A private-by-design home lab with an optimistic outlook. This is a public information site; internal services are not publicly exposed.</p><div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/bonesmello/progresscity" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> PROGRESS CITY · A PERSONAL PROJECT</span><span>SMALL SERVER / BIG POSSIBILITIES <span aria-hidden="true">✦</span></span></div></footer>
+</body>
+</html>
